@@ -7,10 +7,24 @@ AI 비서 Muse가 만든 전략 보고서 원문과, 그 보고서에 대한 검
 
 ## 채널
 
-- 인스타그램: toto.maltipom
-- 유튜브: '토토 말티폼' @toto.maltipom (https://www.youtube.com/@toto.maltipom)
-- 네이버 블로그: https://blog.naver.com/woogi-lifelog
+- 인스타그램: [@toto.maltipom](https://www.instagram.com/toto.maltipom)
+- 유튜브: '토토 말티폼' [@toto.maltipom](https://www.youtube.com/@toto.maltipom)
+- 네이버 블로그: https://blog.naver.com/woogi_lifelog (밑줄 주소)
   - 2026-12-17에 주소를 바꿨습니다(이전 kimjunguk123). 04번 보고서 원문에는 옛 주소가 그대로 남아 있습니다.
+
+## 업로드 스케줄
+
+| 요일 | 인스타 | 유튜브 | 블로그 |
+|---|---|---|---|
+| 월 | 토토의 역사 | - | 글 1편 |
+| 화 | 릴스 | 쇼츠 | - |
+| 수 | 토토의 역사 | - | 글 1편 |
+| 목 | 릴스 | 쇼츠 | - |
+| 금 | 토토의 역사 | - | 글 1편 |
+| 토 | 릴스 | 쇼츠 | - |
+
+- 여행·식당·카페·제품 후기는 다녀올 때마다 올립니다.
+- 토토의 역사 시리즈 진행 상황: [tracker.html](tracker.html)
 
 ## 파일 목록
 
@@ -22,12 +36,15 @@ AI 비서 Muse가 만든 전략 보고서 원문과, 그 보고서에 대한 검
 | `04_muse-report_3channel.md` | Muse 보고서 원문 2: 토토 3채널(인스타·유튜브·블로그) 성장·수익화 전략 보고서 (붙여넣은 내용 그대로) |
 | `05_review-2_3channel.md` | 2차 검토 의견 |
 | `06_supplement-2_3channel.md` | 2차 보완안 (Muse에 붙여넣는 용도) |
+| `07_muse-report_3channel_latest.md` | 보완안 2차 반영 + 블로그 주 3회(월·수·금) 등 최신 상태 반영본 |
+| `tracker.html` | 토토의 역사 시리즈 51회차 트래커 페이지 |
 
 ## 흐름
 
 1. 인스타그램 단독 보고서(01) → 검토(02) → 보완안(03)을 Muse에 전달
 2. Muse가 보완안을 반영하고 유튜브·네이버 블로그를 더해 3채널 보고서(04)로 개정
 3. 3채널 보고서 검토(05) → 보완안(06)
+4. 보완안 반영본(07)과 트래커 페이지(tracker.html) 추가
 
 ## 참고
 
